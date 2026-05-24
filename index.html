@@ -1,0 +1,430 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=yes">
+  <title>Happy Brothers Day | Raja</title>
+  <!-- Font Awesome 6 for clean modern icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Poppins', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 10%, #0b0c2e, #03031a);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* ---- animated floating particles background ---- */
+    .particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      background: rgba(255, 215, 0, 0.25);
+      border-radius: 50%;
+      filter: blur(1px);
+      box-shadow: 0 0 15px #fbbf24, 0 0 30px #a855f7;
+      animation: floatParticle 18s infinite ease-in-out;
+      opacity: 0.5;
+    }
+
+    @keyframes floatParticle {
+      0% {
+        transform: translateY(0) translateX(0) scale(0.8);
+        opacity: 0.3;
+      }
+      50% {
+        transform: translateY(-120px) translateX(30px) scale(1.4);
+        opacity: 0.7;
+      }
+      100% {
+        transform: translateY(-240px) translateX(-20px) scale(0.7);
+        opacity: 0.2;
+      }
+    }
+
+    /* main glass card container */
+    .glass-wrapper {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 950px;
+      background: rgba(15, 20, 45, 0.45);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-radius: 3.5rem;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 30px 55px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 215, 0, 0.15), 0 0 35px rgba(168, 85, 247, 0.5);
+      border: 1px solid rgba(255, 215, 0, 0.25);
+      transition: all 0.3s ease;
+      color: #f5f0ff;
+    }
+
+    /* hero section */
+    .hero {
+      text-align: center;
+      margin-bottom: 2.8rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 8vw, 4.5rem);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #fbbf24 0%, #d8b4fe 45%, #fde68a 80%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: drop-shadow(0 0 18px #c084fc);
+      margin-bottom: 0.3rem;
+      line-height: 1.2;
+    }
+
+    .brother-name {
+      font-size: 2.8rem;
+      font-weight: 600;
+      background: linear-gradient(to right, #e9d5ff, #fcd34d);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 20px #c084fc;
+      margin-bottom: 1.2rem;
+      letter-spacing: 2px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      font-weight: 400;
+      max-width: 600px;
+      margin: 0 auto;
+      color: rgba(255, 255, 255, 0.8);
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(8px);
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      display: inline-block;
+      font-style: italic;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.4);
+    }
+
+    /* cards grid */
+    .cards-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      justify-content: center;
+      margin: 2.8rem 0 2.2rem;
+    }
+
+    .card {
+      flex: 1 1 250px;
+      background: rgba(20, 25, 55, 0.5);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 2.2rem;
+      padding: 2rem 1.5rem;
+      border: 1px solid rgba(255, 215, 0, 0.3);
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.6), 0 0 18px rgba(168, 85, 247, 0.4);
+      transition: all 0.35s cubic-bezier(0.23, 1, 0.32, 1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #fbbf24;
+      box-shadow: 0 30px 45px rgba(251, 191, 36, 0.25), 0 0 35px #a855f7;
+      background: rgba(30, 35, 70, 0.65);
+    }
+
+    .card i {
+      font-size: 2.8rem;
+      margin-bottom: 1.2rem;
+      color: #fbbf24;
+      filter: drop-shadow(0 0 12px #f59e0b);
+      transition: transform 0.3s;
+    }
+
+    .card:hover i {
+      transform: scale(1.1);
+      color: #fde047;
+    }
+
+    .card h3 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      background: linear-gradient(to bottom, #fde68a, #d8b4fe);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .card-message {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-top: 0.7rem;
+      line-height: 1.5;
+      font-weight: 400;
+      transition: all 0.3s;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+
+    .card.active .card-message {
+      max-height: 150px;
+      opacity: 1;
+      margin-top: 1rem;
+      padding: 0.5rem;
+      background: rgba(0,0,0,0.25);
+      border-radius: 1.2rem;
+      backdrop-filter: blur(5px);
+    }
+
+    /* wish button card special */
+    .wish-button-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .glow-button {
+      background: transparent;
+      border: 2px solid #fbbf24;
+      color: #fde68a;
+      font-weight: 600;
+      font-size: 1.2rem;
+      padding: 0.9rem 1.8rem;
+      border-radius: 3rem;
+      backdrop-filter: blur(14px);
+      background: rgba(251, 191, 36, 0.08);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 0 18px #fbbf24;
+      margin-top: 0.5rem;
+    }
+
+    .glow-button:hover {
+      background: rgba(251, 191, 36, 0.25);
+      box-shadow: 0 0 35px #fbbf24, 0 0 60px #a855f7;
+      border-color: #fde047;
+      color: #fff7d6;
+      transform: scale(1.03);
+    }
+
+    .wish-message-animated {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-top: 1.2rem;
+      color: #fde047;
+      text-shadow: 0 0 20px #c084fc, 0 0 8px #000;
+      background: linear-gradient(135deg, #fcd34d, #e9d5ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      transition: 0.4s;
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    .wish-message-animated.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* footer */
+    .footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.6);
+      border-top: 1px solid rgba(255, 215, 0, 0.2);
+      padding-top: 1.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .footer i {
+      color: #fbbf24;
+      filter: drop-shadow(0 0 8px gold);
+    }
+
+    @media (max-width: 600px) {
+      .glass-wrapper {
+        padding: 2rem 1.2rem;
+      }
+      .card {
+        padding: 1.8rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- floating particle background -->
+  <div class="particles" id="particles"></div>
+
+  <div class="glass-wrapper">
+    <!-- Hero Section -->
+    <div class="hero">
+      <h1>Happy Brothers Day</h1>
+      <div class="brother-name">Raja</div>
+      <div class="subtitle">
+        <i class="fas fa-heart" style="margin-right: 6px; color: #fbbf24;"></i> 
+        A brother is not just family, he is strength, support, and forever friendship.
+      </div>
+    </div>
+
+    <!-- Interactive Cards -->
+    <div class="cards-grid">
+      <!-- Card 1: Importance of Brother -->
+      <div class="card" id="cardImportance">
+        <i class="fas fa-shield-haltered"></i>
+        <h3>Importance of Brother</h3>
+        <div class="card-message" id="msgImportance">
+          ✨ A brother always stands beside you in every situation. He protects, supports, and motivates you.
+        </div>
+      </div>
+
+      <!-- Card 2: Brother Bond -->
+      <div class="card" id="cardBond">
+        <i class="fas fa-hand-holding-heart"></i>
+        <h3>Brother Bond</h3>
+        <div class="card-message" id="msgBond">
+          🌟 The bond between brothers is filled with memories, fun, loyalty, and endless support.
+        </div>
+      </div>
+
+      <!-- Card 3: Send Wishes Button -->
+      <div class="card wish-button-card" id="cardWish">
+        <i class="fas fa-gift" style="color: #fbbf24;"></i>
+        <h3 style="margin-bottom: 0.2rem;">Send Wishes</h3>
+        <button class="glow-button" id="wishButton">
+          <i class="fas fa-paper-plane"></i> Send Brothers Day Wishes
+        </button>
+        <div class="wish-message-animated" id="wishMessage">
+          Happy Brothers Day Raja ❤️
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <i class="fas fa-heart"></i> Made with love for brothers <i class="fas fa-heart"></i>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      // ----- generate floating particles dynamically -----
+      const particlesContainer = document.getElementById('particles');
+      const particleCount = 35;
+
+      for (let i = 0; i < particleCount; i++) {
+        const particle = document.createElement('div');
+        particle.className = 'particle';
+        const size = Math.random() * 8 + 4;
+        particle.style.width = `${size}px`;
+        particle.style.height = `${size}px`;
+        particle.style.left = `${Math.random() * 100}%`;
+        particle.style.top = `${Math.random() * 100}%`;
+        particle.style.animationDelay = `${Math.random() * 15}s`;
+        particle.style.animationDuration = `${Math.random() * 20 + 12}s`;
+        // vary colors slightly
+        if (Math.random() > 0.7) {
+          particle.style.background = 'rgba(192, 132, 252, 0.5)';
+          particle.style.boxShadow = '0 0 18px #c084fc, 0 0 30px #fbbf24';
+        }
+        particlesContainer.appendChild(particle);
+      }
+
+      // ----- interactive card toggle logic -----
+      const cardImportance = document.getElementById('cardImportance');
+      const cardBond = document.getElementById('cardBond');
+      
+      function toggleCard(cardElement) {
+        if (!cardElement) return;
+        // Toggle active class (shows message)
+        cardElement.classList.toggle('active');
+      }
+
+      cardImportance.addEventListener('click', function(e) {
+        // Prevent if clicking on child message itself (avoid double toggle issues)
+        toggleCard(cardImportance);
+      });
+
+      cardBond.addEventListener('click', function(e) {
+        toggleCard(cardBond);
+      });
+
+      // ----- Wish button interaction with animated text -----
+      const wishButton = document.getElementById('wishButton');
+      const wishMessage = document.getElementById('wishMessage');
+
+      wishButton.addEventListener('click', function(e) {
+        e.stopPropagation(); // prevent card click from interfering
+        // Toggle wish message visibility with animation
+        if (wishMessage.classList.contains('show')) {
+          wishMessage.classList.remove('show');
+        } else {
+          wishMessage.classList.add('show');
+        }
+      });
+
+      // Also allow clicking on the wish card (but not on button) to maybe do nothing special,
+      // we just keep the card itself without toggle to avoid conflict.
+      const cardWish = document.getElementById('cardWish');
+      cardWish.addEventListener('click', function(e) {
+        // if the click is directly on the card background (not button/message), optionally we can also show wish?
+        // But better to let only button handle, so we stop propagation from button already done.
+        // If user clicks card outside button, we can trigger same wish button behavior for convenience.
+        if (e.target !== wishButton && !wishButton.contains(e.target) && e.target !== wishMessage) {
+          // simulate button click
+          wishButton.click();
+        }
+      });
+
+      // Small extra: smooth scroll not needed here, but add hover glow already in CSS.
+      // Also ensure active cards can be toggled off individually.
+      console.log('✨ Happy Brothers Day, Raja! Premium experience ready.');
+    })();
+  </script>
+</body>
+</html></pre>
+        </body>
+    </html>
